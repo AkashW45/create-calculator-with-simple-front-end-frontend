@@ -1,0 +1,17 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Docker
+.docker/
+
+# Logs
+*.log
+
+# Ignore everything that might be generated
